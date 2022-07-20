@@ -67,7 +67,7 @@ https://www.w3schools.com/css/css_specificity.asp
 
 https://www.w3schools.com/css/css3_mediaqueries.asp
 
-Препроцесори
+## Препроцесори
 
 Препроцесори використовуються, щоб краще організовувати CSS код, ми будемо на них зупинятись більш детально, коли будемо робити проект на фреймворку.
 
